@@ -32,10 +32,16 @@ check the pack:
 
 ## Install
 
-Open the repository you want the loop in, with an agent that has shell access (Copilot agent mode or CLI, Claude
-Code, Codex), and say:
+Clone the pack anywhere on your machine:
 
-> Install the agentic loop skills from `<path to this folder>`.
+```text
+git clone https://github.com/Agentic-Loop-Skills/agentic-loop-skills.git
+```
+
+Then open the repository you want the loop in, with an agent that has shell access (Copilot agent mode or CLI,
+Claude Code, Codex), and say:
+
+> Install the agentic loop skills from `<path to the clone>`.
 
 The agent follows [INSTALL.md](INSTALL.md):
 1. It detects your environment.

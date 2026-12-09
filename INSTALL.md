@@ -42,11 +42,11 @@ This file is the install protocol. **Agents: when a user asks you to install the
 
 ## Installing from GitHub with `gh skill`
 
-If this pack is published to a GitHub repository, `gh skill` (GitHub CLI 2.90+, public preview) can fetch the skills:
+`gh skill` (GitHub CLI 2.90+, public preview) can fetch the skills from the published pack:
 
 ```text
-gh skill preview OWNER/REPO agentic-loop-setup
-gh skill install OWNER/REPO agentic-loop-setup      # repeat for debate, verify, agentic-loop-audit
+gh skill preview Agentic-Loop-Skills/agentic-loop-skills agentic-loop-setup
+gh skill install Agentic-Loop-Skills/agentic-loop-skills agentic-loop-setup   # repeat for debate, verify, agentic-loop-audit
 ```
 
 Then run the `agentic-loop-setup` skill in the target repository. `gh skill` places the skill folders; the setup
