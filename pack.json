@@ -1,0 +1,46 @@
+{
+  "name": "agentic-loop",
+  "version": "1.0.0",
+  "description": "Debate and verify: adversarial two-model loops for agentic development, packaged as Agent Skills for GitHub Copilot, Claude Code and Codex.",
+  "skills": [
+    "debate",
+    "verify",
+    "agentic-loop-setup",
+    "agentic-loop-audit"
+  ],
+  "entrypoints": {
+    "install_protocol": "INSTALL.md",
+    "setup_skill": "skills/agentic-loop-setup/SKILL.md",
+    "installer": "skills/agentic-loop-setup/assets/engine/agentic_loop.py",
+    "audit": "skills/agentic-loop-audit/scripts/audit.py",
+    "answers_schema": "skills/agentic-loop-setup/references/answers-schema.md"
+  },
+  "requires": {
+    "python": ">=3.11",
+    "git": true,
+    "headless_backends_any_of": [
+      "copilot",
+      "claude",
+      "codex"
+    ]
+  },
+  "harnesses": {
+    "copilot": {
+      "project_skills": ".github/skills",
+      "personal_skills": "~/.copilot/skills",
+      "agents": ".github/agents"
+    },
+    "claude": {
+      "project_skills": ".claude/skills",
+      "personal_skills": "~/.claude/skills",
+      "agents": ".claude/agents"
+    },
+    "codex": {
+      "project_skills": ".agents/skills",
+      "personal_skills": "~/.agents/skills",
+      "agents": null
+    }
+  },
+  "runtime_dir": ".agentic-loop",
+  "license": "MIT"
+}
